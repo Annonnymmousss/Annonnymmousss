@@ -12,8 +12,7 @@
 </div>
   
 ```rust
-I believe in quality, coffee and Rust.
-I like networks, automation, math and infra.
+A java junkie!!
 ```
 </div>
 
